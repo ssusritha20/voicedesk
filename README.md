@@ -68,9 +68,9 @@ VPC CIDR: `10.0.0.0/16`
 ![Security groups](screenshots/day1-security-groups.png)
 
 ### Database and app
-![Ticket saved in RDS](screenshots/06-ticket-saved-in-rds.png)
+![Ticket saved in RDS](screenshots/day2-ticket-saved-in-rds.png)
 
 ### Load balancing and storage
-![Healthy targets](screenshots/07-healthy-targets.png)
-![VoiceDesk live](screenshots/08-voicedesk-live.png)
-![EFS shared](screenshots/09-efs-shared.png)
+![Healthy targets](screenshots/day3-healthy-targets.png)
+![VoiceDesk live](screenshots/day-3-voicedesk-live.png)
+![EFS shared](screenshots/day3-efs-shared.png)
