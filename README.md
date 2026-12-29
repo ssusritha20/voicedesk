@@ -63,14 +63,4 @@ VPC CIDR: `10.0.0.0/16`
 
 ## Screenshots
 
-### Network
-![VPC resource map](screenshots/day-1%20vpc-resource-map.png)
-![Security groups](screenshots/day1-security-groups.png)
-
-### Database and app
-![Ticket saved in RDS](screenshots/day2-ticket-saved-in-rds.png)
-
-### Load balancing and storage
-![Healthy targets](screenshots/day3-healthy-targets.png)
-![VoiceDesk live](screenshots/day-3-voicedesk-live.png)
-![EFS shared](screenshots/day3-efs-shared.png)
+See the [screenshots](screenshots) folder.
