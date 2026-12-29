@@ -64,13 +64,13 @@ VPC CIDR: `10.0.0.0/16`
 ## Screenshots
 
 ### Network
-![VPC resource map](day-1/01-vpc-resource-map.png)
-![Security groups](day-1/05-security-groups.png)
+![VPC resource map](screenshots/day-1%20vpc-resource-map.png)
+![Security groups](screenshots/day1-security-groups.png)
 
 ### Database and app
-![Ticket saved in RDS](day-2-3/06-ticket-saved-in-rds.png)
+![Ticket saved in RDS](screenshots/06-ticket-saved-in-rds.png)
 
 ### Load balancing and storage
-![Healthy targets](day-2-3/07-healthy-targets.png)
-![VoiceDesk live](day-2-3/08-voicedesk-live.png)
-![EFS shared](day-2-3/09-efs-shared.png)
+![Healthy targets](screenshots/07-healthy-targets.png)
+![VoiceDesk live](screenshots/08-voicedesk-live.png)
+![EFS shared](screenshots/09-efs-shared.png)
